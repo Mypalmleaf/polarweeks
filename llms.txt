@@ -1,0 +1,23 @@
+# PolarWeeks
+
+> Expeditionsreisen ins Eis, ehrlich erklärt: wann die beste Zeit ist, wie oft du an Land kommst und was die Reise wirklich kostet. Expedition voyages into the ice, honestly explained: when to go, how often you get ashore and what the trip really costs.
+
+## Deutsch
+
+PolarWeeks erklärt Expeditionsreisen in die Antarktis und Arktis: Ratgeber mit Quellen und ein Kostenrechner. Es werden noch keine Reisen angeboten. PolarWeeks ist kein Reiseveranstalter.
+
+- [Die beste Reisezeit für Antarktis und Arktis](https://polarweeks.com/de/ratgeber/beste-reisezeit-antarktis-arktis/): Monat für Monat: Licht, Tiere und Eis von November bis März, und wann Spitzbergen und Grönland dran sind.
+- [Was eine Antarktisreise wirklich kostet](https://polarweeks.com/de/ratgeber/was-kostet-eine-antarktisreise/): Schiffsplatz, Flüge, Nächte davor, Versicherung, Kleidung, Trinkgeld: eine ehrliche Gesamtrechnung.
+- [Schiffsgröße und Landgang: was wirklich zählt](https://polarweeks.com/de/ratgeber/schiffsgroesse-und-landgang/): Warum 100 Gäste eine andere Reise erleben als 500, und was Eisklassen und Landeregeln bedeuten.
+- [Kostenrechner für Antarktis- und Arktisreisen](https://polarweeks.com/de/kostenrechner/)
+- [Für Anbieter](https://polarweeks.com/de/fuer-anbieter/)
+
+## English
+
+PolarWeeks explains expedition voyages to Antarctica and the Arctic: guides with sources and a cost calculator. No voyages are offered yet. PolarWeeks is not a tour operator.
+
+- [The best time to visit Antarctica and the Arctic](https://polarweeks.com/en/guides/best-time-antarctica-arctic/): Month by month: light, wildlife and ice from November to March, and when to go to Svalbard and Greenland.
+- [What a voyage to Antarctica really costs](https://polarweeks.com/en/guides/antarctica-cruise-cost/): Your place on the ship, flights, hotel nights, insurance, clothing, tips: an honest total.
+- [Ship size and landings: what really matters](https://polarweeks.com/en/guides/ship-size-and-landings/): Why 100 guests have a different voyage from 500, and what ice classes and landing rules mean.
+- [Cost calculator for Antarctica and Arctic voyages](https://polarweeks.com/en/cost-calculator/)
+- [For operators](https://polarweeks.com/en/for-operators/)
